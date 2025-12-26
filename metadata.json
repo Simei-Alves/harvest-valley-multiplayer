@@ -1,0 +1,5 @@
+{
+  "name": "Harvest Valley Multiplayer",
+  "description": "A 2D top-down farming RPG with custom tile rendering, animated tiles, and virtual controls optimized for mobile.",
+  "requestFramePermissions": []
+}
